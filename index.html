@@ -1,0 +1,1236 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Programming Quiz</title>
+    <link rel="icon" type="image/x-icon" href="../image/AZ.png" />
+    <link rel="stylesheet" href="style.css" />
+    <!-- Bootstrap CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <!--External css link -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-8 col-md-5 sm col-sm-12 sm-mb-5">
+          <h1>Programming languages</h1>
+        </div>
+        <div class="col-lg-4 col-md-7 col-sm-12 hms">
+          <div id="timerDisplay">
+            <div class="time-box">
+              <div class="label">HOURS</div>
+              <div id="hoursDisplay" class="display-unit">00</div>
+            </div>
+            <div class="separator">:</div>
+            <div class="time-box">
+              <div class="label">MINUTES</div>
+              <div id="minutesDisplay" class="display-unit">00</div>
+            </div>
+            <div class="separator">:</div>
+            <div class="time-box">
+              <div class="label">SECONDS</div>
+              <div id="secondsDisplay" class="display-unit">00</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+        <!-- LEFT SIDE: Tabs -->
+        <div class="col-lg-5">
+          <div class="nav flex-column" id="langTabs" role="tablist">
+            <button
+              class="lang-card css-card active"
+              id="css-tab"
+              data-bs-toggle="tab"
+              data-bs-target="#css"
+              type="button"
+              role="tab"
+            >
+              <i class="bi bi-globe"></i> CSS
+            </button>
+
+            <button
+              class="lang-card html-card"
+              id="html-tab"
+              data-bs-toggle="tab"
+              data-bs-target="#html"
+              type="button"
+              role="tab"
+            >
+              <i class="bi bi-envelope"></i> HTML
+            </button>
+
+            <button
+              class="lang-card java-card"
+              id="java-tab"
+              data-bs-toggle="tab"
+              data-bs-target="#java"
+              type="button"
+              role="tab"
+            >
+              <i class="bi bi-file-code"></i> Java
+            </button>
+
+            <button
+              class="lang-card bootstrap-card"
+              id="bootstrap-tab"
+              data-bs-toggle="tab"
+              data-bs-target="#bootstrap"
+              type="button"
+              role="tab"
+            >
+              <i class="bi bi-bootstrap"></i> Bootstrap
+            </button>
+          </div>
+        </div>
+        <!-- RIGHT SIDE: Tab Content -->
+        <div class="col-lg-7">
+          <div class="tab-content" id="langTabContent">
+            <!-- ================= CSS QUIZ ================= -->
+            <div
+              class="tab-pane fade show active"
+              id="css"
+              role="tabpanel"
+              aria-labelledby="css-tab"
+            >
+              <div
+                id="cssCarousel"
+                class="carousel slide"
+                data-bs-interval="false"
+              >
+                <div class="carousel-inner">
+                  <!-- CSS Intro -->
+                  <div class="carousel-item active text-center p-4">
+                    <div
+                      class="intro-content d-flex flex-column justify-content-center align-items-center h-100"
+                    >
+                      <h3 class="intro-title">CSS Quiz</h3>
+                      <p class="intro-desc">
+                        Ready to test your CSS knowledge? Click Start to begin.
+                      </p>
+                      <button
+                        class="btn css-card btn-lg"
+                        data-bs-target="#cssCarousel"
+                        data-bs-slide="next"
+                        id="startButton"
+                      >
+                        Start
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Q1 -->
+                  <div class="carousel-item p-4">
+                    <h6>1. What does CSS stand for?</h6>
+                    <div class="form-check">
+                      <input type="radio" name="cssQ1" /><label
+                        >Cascading Style Sheets</label
+                      >
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="cssQ1" /><label
+                        >Colorful Style Sheets</label
+                      >
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="cssQ1" /><label
+                        >Computer Style Sheets</label
+                      >
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="cssQ1" /><label
+                        >Creative Style Sheets</label
+                      >
+                    </div>
+                    <div class="mt-3">
+                      <button
+                        class="btn btn-prev"
+                        data-bs-slide="prev"
+                        data-bs-target="#cssCarousel"
+                      >
+                        Previous
+                      </button>
+                      <button
+                        class="btn btn-next"
+                        data-bs-slide="next"
+                        data-bs-target="#cssCarousel"
+                      >
+                        Next
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Q2 -->
+                  <div class="carousel-item p-4">
+                    <h6>2. Which property changes text color?</h6>
+                    <div class="form-check">
+                      <input type="radio" name="cssQ2" /><label
+                        >font-color</label
+                      >
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="cssQ2" /><label>color</label>
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="cssQ2" /><label
+                        >text-color</label
+                      >
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="cssQ2" /><label
+                        >font-style</label
+                      >
+                    </div>
+                    <div class="mt-3">
+                      <button
+                        class="btn btn-prev"
+                        data-bs-slide="prev"
+                        data-bs-target="#cssCarousel"
+                      >
+                        Previous
+                      </button>
+                      <button
+                        class="btn btn-next"
+                        data-bs-slide="next"
+                        data-bs-target="#cssCarousel"
+                      >
+                        Next
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Q3 -->
+                  <div class="carousel-item p-4">
+                    <h6>3. Which CSS property changes the background color?</h6>
+                    <div class="form-check">
+                      <input type="radio" name="cssQ3" /><label>bgcolor</label>
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="cssQ3" /><label
+                        >background-color</label
+                      >
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="cssQ3" /><label>color</label>
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="cssQ3" /><label
+                        >background-style</label
+                      >
+                    </div>
+                    <div class="mt-3">
+                      <button
+                        class="btn btn-prev"
+                        data-bs-slide="prev"
+                        data-bs-target="#cssCarousel"
+                      >
+                        Previous
+                      </button>
+                      <button
+                        class="btn btn-next"
+                        data-bs-slide="next"
+                        data-bs-target="#cssCarousel"
+                      >
+                        Next
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Q4 -->
+                  <div class="carousel-item p-4">
+                    <h6>4. Which HTML tag links an external CSS file?</h6>
+                    <div class="form-check">
+                      <input type="radio" name="cssQ4" /><label
+                        >&lt;link&gt;</label
+                      >
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="cssQ4" /><label
+                        >&lt;style&gt;</label
+                      >
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="cssQ4" /><label
+                        >&lt;css&gt;</label
+                      >
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="cssQ4" /><label
+                        >&lt;script&gt;</label
+                      >
+                    </div>
+                    <div class="mt-3">
+                      <button
+                        class="btn btn-prev"
+                        data-bs-slide="prev"
+                        data-bs-target="#cssCarousel"
+                      >
+                        Previous
+                      </button>
+                      <button
+                        class="btn btn-next"
+                        data-bs-slide="next"
+                        data-bs-target="#cssCarousel"
+                      >
+                        Next
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Q5 -->
+                  <div class="carousel-item p-4">
+                    <h6>5. How do you make a class selector in CSS?</h6>
+                    <div class="form-check">
+                      <input type="radio" name="cssQ5" /><label
+                        >#classname</label
+                      >
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="cssQ5" /><label
+                        >.classname</label
+                      >
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="cssQ5" /><label
+                        >*classname</label
+                      >
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="cssQ5" /><label
+                        >classname</label
+                      >
+                    </div>
+                    <div class="mt-3">
+                      <button
+                        class="btn btn-prev"
+                        data-bs-slide="prev"
+                        data-bs-target="#cssCarousel"
+                      >
+                        Previous
+                      </button>
+                      <button
+                        class="btn btn-finish"
+                        data-bs-slide="next"
+                        data-bs-target="#cssCarousel"
+                        id="stopButton"
+                      >
+                        Finish
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- CSS Finish -->
+                  <div class="carousel-item text-center p-4">
+                    <div
+                      class="intro-content d-flex flex-column justify-content-center align-items-center h-100"
+                    >
+                      <h3 class="intro-title">Quiz Complete!</h3>
+                      <p class="intro-desc">
+                        Your Score: <span id="cssScore">0 / 5</span>
+                      </p>
+                      <p class="intro-desc">
+                        Great job! You finished the CSS quiz!
+                      </p>
+                      <button
+                        class="btn css-card btn-lg"
+                        data-bs-slide-to="0"
+                        data-bs-target="#cssCarousel"
+                        id="restartButton"
+                      >
+                        Restart
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ================= HTML QUIZ ================= -->
+            <div
+              class="tab-pane fade"
+              id="html"
+              role="tabpanel"
+              aria-labelledby="html-tab"
+            >
+              <div
+                id="htmlCarousel"
+                class="carousel slide"
+                data-bs-interval="false"
+              >
+                <div class="carousel-inner">
+                  <!-- HTML Intro -->
+                  <div class="carousel-item active text-center p-4">
+                    <div
+                      class="intro-content d-flex flex-column justify-content-center align-items-center h-100"
+                    >
+                      <h3 class="intro-title">HTML Quiz</h3>
+                      <p class="intro-desc">
+                        Ready to test your HTML knowledge? Click Start to begin.
+                      </p>
+                      <button
+                        class="btn html-card btn-lg"
+                        data-bs-target="#htmlCarousel"
+                        data-bs-slide="next"
+                        id="sitButton"
+                      >
+                        Start
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Q1 -->
+                  <div class="carousel-item p-4">
+                    <h6>1. What does HTML stand for?</h6>
+                    <div class="form-check">
+                      <input type="radio" name="htmlQ1" /><label>
+                        Hyper Text Markup Language</label
+                      >
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="htmlQ1" /><label>
+                        Hyperlinks and Text Markup Language</label
+                      >
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="htmlQ1" /><label>
+                        Home Tool Markup Language</label
+                      >
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="htmlQ1" /><label>
+                        High Tech Modern Language</label
+                      >
+                    </div>
+                    <div class="mt-3">
+                      <button
+                        class="btn btn-prev"
+                        data-bs-slide="prev"
+                        data-bs-target="#htmlCarousel"
+                      >
+                        Previous
+                      </button>
+                      <button
+                        class="btn btn-next"
+                        data-bs-slide="next"
+                        data-bs-target="#htmlCarousel"
+                      >
+                        Next
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Q2 -->
+                  <div class="carousel-item p-4">
+                    <h6>
+                      2. Choose the correct HTML element for the largest
+                      heading:
+                    </h6>
+                    <div class="form-check">
+                      <input type="radio" name="htmlQ2" /><label
+                        >&lt;h1&gt;</label
+                      >
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="htmlQ2" /><label
+                        >&lt;heading&gt;</label
+                      >
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="htmlQ2" /><label
+                        >&lt;h6&gt;</label
+                      >
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="htmlQ2" /><label
+                        >&lt;head&gt;</label
+                      >
+                    </div>
+                    <div class="mt-3">
+                      <button
+                        class="btn btn-prev"
+                        data-bs-slide="prev"
+                        data-bs-target="#htmlCarousel"
+                      >
+                        Previous
+                      </button>
+                      <button
+                        class="btn btn-next"
+                        data-bs-slide="next"
+                        data-bs-target="#htmlCarousel"
+                      >
+                        Next
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Q3 -->
+                  <div class="carousel-item p-4">
+                    <h6>
+                      3. What is the correct HTML element for inserting a line
+                      break?
+                    </h6>
+                    <div class="form-check">
+                      <input type="radio" name="htmlQ3" /><label
+                        >&lt;br&gt;</label
+                      >
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="htmlQ3" /><label
+                        >&lt;break&gt;</label
+                      >
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="htmlQ3" /><label
+                        >&lt;lb&gt;</label
+                      >
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="htmlQ3" /><label
+                        >&lt;line&gt;</label
+                      >
+                    </div>
+                    <div class="mt-3">
+                      <button
+                        class="btn btn-prev"
+                        data-bs-slide="prev"
+                        data-bs-target="#htmlCarousel"
+                      >
+                        Previous
+                      </button>
+                      <button
+                        class="btn btn-next"
+                        data-bs-slide="next"
+                        data-bs-target="#htmlCarousel"
+                      >
+                        Next
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Q4 -->
+                  <div class="carousel-item p-4">
+                    <h6>
+                      4. Choose the correct HTML element to define emphasized
+                      text
+                    </h6>
+                    <div class="form-check">
+                      <input type="radio" name="htmlQ4" /><label
+                        >&lt;i&gt;</label
+                      >
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="htmlQ4" /><label
+                        >&lt;italic&gt;</label
+                      >
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="htmlQ4" /><label
+                        >&lt;em&gt;</label
+                      >
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="htmlQ4" /><label
+                        >&lt;b&gt;</label
+                      >
+                    </div>
+                    <div class="mt-3">
+                      <button
+                        class="btn btn-prev"
+                        data-bs-slide="prev"
+                        data-bs-target="#htmlCarousel"
+                      >
+                        Previous
+                      </button>
+                      <button
+                        class="btn btn-next"
+                        data-bs-slide="next"
+                        data-bs-target="#htmlCarousel"
+                      >
+                        Next
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Q5 -->
+                  <div class="carousel-item p-4">
+                    <h6>5. Which element is used for a hyperlink?</h6>
+                    <div class="form-check">
+                      <input type="radio" name="htmlQ5" /><label
+                        >&lt;a&gt;</label
+                      >
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="htmlQ5" /><label
+                        >&lt;link&gt;</label
+                      >
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="htmlQ5" /><label
+                        >&lt;hyper&gt;</label
+                      >
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="htmlQ5" /><label
+                        >&lt;href&gt;</label
+                      >
+                    </div>
+                    <div class="mt-3">
+                      <button
+                        class="btn btn-prev"
+                        data-bs-slide="prev"
+                        data-bs-target="#htmlCarousel"
+                      >
+                        Previous
+                      </button>
+                      <button
+                        class="btn btn-finish"
+                        data-bs-slide="next"
+                        data-bs-target="#htmlCarousel"
+                        id="leaveButton"
+                      >
+                        Finish
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- HTML Finish -->
+                  <div class="carousel-item text-center p-4">
+                    <div
+                      class="intro-content d-flex flex-column justify-content-center align-items-center h-100"
+                    >
+                      <h3 class="intro-title">Quiz Complete!</h3>
+                      <p class="intro-desc">
+                        Your Score: <span id="htmlScore">0 / 5</span>
+                      </p>
+                      <p class="intro-desc">
+                        Great job! You finished the HTML quiz!
+                      </p>
+                      <button
+                        class="btn html-card btn-lg"
+                        data-bs-slide-to="0"
+                        data-bs-target="#htmlCarousel"
+                        id="resitButton"
+                      >
+                        Restart
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ================= JAVA QUIZ ================= -->
+            <div
+              class="tab-pane fade"
+              id="java"
+              role="tabpanel"
+              aria-labelledby="java-tab"
+            >
+              <div
+                id="javaCarousel"
+                class="carousel slide"
+                data-bs-interval="false"
+              >
+                <div class="carousel-inner">
+                  <!-- Java Intro -->
+                  <div class="carousel-item active text-center p-4">
+                    <div
+                      class="intro-content d-flex flex-column justify-content-center align-items-center h-100"
+                    >
+                      <h3 class="intro-title">Java Quiz</h3>
+                      <p class="intro-desc">
+                        Ready to test your Java knowledge? Click Start to begin.
+                      </p>
+
+                      <button
+                        class="btn java-card btn-lg"
+                        data-bs-target="#javaCarousel"
+                        data-bs-slide="next"
+                        id="takeButton"
+                      >
+                        Start
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Java Q1 -->
+                  <div class="carousel-item p-4">
+                    <h6>1. Who invented Java?</h6>
+                    <div class="form-check">
+                      <input type="radio" name="javaQ1" id="javaQ1a" />
+                      <label for="javaQ1a">James Gosling</label>
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="javaQ1" id="javaQ1b" />
+                      <label for="javaQ1b">Dennis Ritchie</label>
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="javaQ1" id="javaQ1c" />
+                      <label for="javaQ1c">Bjarne Stroustrup</label>
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="javaQ1" id="javaQ1d" />
+                      <label for="javaQ1d">Guido van Rossum</label>
+                    </div>
+                    <div class="mt-3">
+                      <button
+                        class="btn btn-prev"
+                        data-bs-slide="prev"
+                        data-bs-target="#javaCarousel"
+                      >
+                        Previous
+                      </button>
+                      <button
+                        class="btn btn-next"
+                        data-bs-slide="next"
+                        data-bs-target="#javaCarousel"
+                      >
+                        Next
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Java Q2 -->
+                  <div class="carousel-item p-4">
+                    <h6>2. What is the extension of Java files?</h6>
+                    <div class="form-check">
+                      <input type="radio" name="javaQ2" id="javaQ2a" />
+                      <label for="javaQ2a">.java</label>
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="javaQ2" id="javaQ2b" />
+                      <label for="javaQ2b">.class</label>
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="javaQ2" id="javaQ2c" />
+                      <label for="javaQ2c">.jav</label>
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="javaQ2" id="javaQ2d" />
+                      <label for="javaQ2d">.js</label>
+                    </div>
+                    <div class="mt-3">
+                      <button
+                        class="btn btn-prev"
+                        data-bs-slide="prev"
+                        data-bs-target="#javaCarousel"
+                      >
+                        Previous
+                      </button>
+                      <button
+                        class="btn btn-next"
+                        data-bs-slide="next"
+                        data-bs-target="#javaCarousel"
+                      >
+                        Next
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Java Q3 -->
+                  <div class="carousel-item p-4">
+                    <h6>
+                      3. Which keyword is used to inherit a class in Java?
+                    </h6>
+                    <div class="form-check">
+                      <input type="radio" name="javaQ3" id="javaQ3a" />
+                      <label for="javaQ3a">this</label>
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="javaQ3" id="javaQ3b" />
+                      <label for="javaQ3b">super</label>
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="javaQ3" id="javaQ3c" />
+                      <label for="javaQ3c">extends</label>
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="javaQ3" id="javaQ3d" />
+                      <label for="javaQ3d">implements</label>
+                    </div>
+                    <div class="mt-3">
+                      <button
+                        class="btn btn-prev"
+                        data-bs-slide="prev"
+                        data-bs-target="#javaCarousel"
+                      >
+                        Previous
+                      </button>
+                      <button
+                        class="btn btn-next"
+                        data-bs-slide="next"
+                        data-bs-target="#javaCarousel"
+                      >
+                        Next
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Java Q4 -->
+                  <div class="carousel-item p-4">
+                    <h6>4. Which company owns Java?</h6>
+                    <div class="form-check">
+                      <input type="radio" name="javaQ4" id="javaQ4a" />
+                      <label for="javaQ4a">Microsoft</label>
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="javaQ4" id="javaQ4b" />
+                      <label for="javaQ4b">Sun Microsystems</label>
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="javaQ4" id="javaQ4c" />
+                      <label for="javaQ4c">Oracle</label>
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="javaQ4" id="javaQ4d" />
+                      <label for="javaQ4d">Google</label>
+                    </div>
+                    <div class="mt-3">
+                      <button
+                        class="btn btn-prev"
+                        data-bs-slide="prev"
+                        data-bs-target="#javaCarousel"
+                      >
+                        Previous
+                      </button>
+                      <button
+                        class="btn btn-next"
+                        data-bs-slide="next"
+                        data-bs-target="#javaCarousel"
+                      >
+                        Next
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Java Q5 -->
+                  <div class="carousel-item p-4">
+                    <h6>5. Which of the following is not a Java feature?</h6>
+                    <div class="form-check">
+                      <input type="radio" name="javaQ5" id="javaQ5a" />
+                      <label for="javaQ5a">Object-oriented</label>
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="javaQ5" id="javaQ5b" />
+                      <label for="javaQ5b">Platform-independent</label>
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="javaQ5" id="javaQ5c" />
+                      <label for="javaQ5c">Use of pointers</label>
+                    </div>
+                    <div class="form-check">
+                      <input type="radio" name="javaQ5" id="javaQ5d" />
+                      <label for="javaQ5d">Secure</label>
+                    </div>
+                    <div class="mt-3">
+                      <button
+                        class="btn btn-prev"
+                        data-bs-slide="prev"
+                        data-bs-target="#javaCarousel"
+                      >
+                        Previous
+                      </button>
+                      <button
+                        class="btn btn-finish"
+                        data-bs-slide="next"
+                        data-bs-target="#javaCarousel"
+                        id="endButton"
+                      >
+                        Finish
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Java Finish -->
+                  <div class="carousel-item text-center p-4">
+                    <div
+                      class="intro-content d-flex flex-column justify-content-center align-items-center h-100"
+                    >
+                      <h3 class="intro-title">Quiz Complete!</h3>
+                      <p class="intro-desc">
+                        Your Score: <span id="javaScore">0 / 5</span>
+                      </p>
+                      <p class="intro-desc">
+                        Great job! You finished the Java quiz!
+                      </p>
+                      <button
+                        class="btn java-card btn-lg"
+                        data-bs-slide-to="0"
+                        data-bs-target="#javaCarousel"
+                        id="retakeButton"
+                      >
+                        Restart
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ================= BOOTSTRAP TAB ================= -->
+            <div
+              class="tab-pane fade"
+              id="bootstrap"
+              role="tabpanel"
+              aria-labelledby="bootstrap-tab"
+            >
+              <div
+                id="bootstrapCarousel"
+                class="carousel slide"
+                data-bs-interval="false"
+              >
+                <div class="carousel-inner">
+                  <!-- Bootstrap Intro -->
+                  <div class="carousel-item active text-center p-4">
+                    <div
+                      class="intro-content d-flex flex-column justify-content-center align-items-center h-100"
+                    >
+                      <h3 class="intro-title">Bootstrap Quiz</h3>
+                      <p class="intro-desc">
+                        Ready to test your Bootstrap knowledge? Click Start to
+                        begin.
+                      </p>
+                      <button
+                        class="btn bootstrap-card btn-lg"
+                        data-bs-target="#bootstrapCarousel"
+                        data-bs-slide="next"
+                        id="testButton"
+                      >
+                        Start
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Q1 -->
+                  <div class="carousel-item p-4">
+                    <h6>
+                      1. What is the fundamental basis of Bootstrap's responsive
+                      layout system?
+                    </h6>
+                    <div class="form-check">
+                      <input
+                        type="radio"
+                        name="bootstrapQ1"
+                        id="bootstrapQ1a"
+                      />
+                      <label for="bootstrapQ1a"
+                        >A Flexbox system based on 8 equal columns.</label
+                      >
+                    </div>
+                    <div class="form-check">
+                      <input
+                        type="radio"
+                        name="bootstrapQ1"
+                        id="bootstrapQ1b"
+                      />
+                      <label for="bootstrapQ1b"
+                        >A Grid System based on a 12-column layout.</label
+                      >
+                    </div>
+                    <div class="form-check">
+                      <input
+                        type="radio"
+                        name="bootstrapQ1"
+                        id="bootstrapQ1c"
+                      />
+                      <label for="bootstrapQ1c"
+                        >A fixed-width layout that changes only at the desktop
+                        breakpoint.</label
+                      >
+                    </div>
+                    <div class="form-check">
+                      <input
+                        type="radio"
+                        name="bootstrapQ1"
+                        id="bootstrapQ1d"
+                      />
+                      <label for="bootstrapQ1d"
+                        >A system relying primarily on CSS Grid.</label
+                      >
+                    </div>
+                    <div class="mt-3">
+                      <button
+                        class="btn btn-prev"
+                        data-bs-target="#bootstrapCarousel"
+                        data-bs-slide="prev"
+                      >
+                        Previous
+                      </button>
+                      <button
+                        class="btn btn-next"
+                        data-bs-target="#bootstrapCarousel"
+                        data-bs-slide="next"
+                      >
+                        Next
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Q2 -->
+                  <div class="carousel-item p-4">
+                    <h6>
+                      2. Which Bootstrap utility class is used to apply a medium
+                      amount of padding to the left side of an element?
+                    </h6>
+                    <div class="form-check">
+                      <input
+                        type="radio"
+                        name="bootstrapQ2"
+                        id="bootstrapQ2a"
+                      />
+                      <label for="bootstrapQ2a">m-l-3</label>
+                    </div>
+                    <div class="form-check">
+                      <input
+                        type="radio"
+                        name="bootstrapQ2"
+                        id="bootstrapQ2b"
+                      />
+                      <label for="bootstrapQ2b">p-s-3</label>
+                    </div>
+                    <div class="form-check">
+                      <input
+                        type="radio"
+                        name="bootstrapQ2"
+                        id="bootstrapQ2c"
+                      />
+                      <label for="bootstrapQ2c">pl-3</label>
+                    </div>
+                    <div class="form-check">
+                      <input
+                        type="radio"
+                        name="bootstrapQ2"
+                        id="bootstrapQ2d"
+                      />
+                      <label for="bootstrapQ2d">padding-left-3</label>
+                    </div>
+                    <div class="mt-3">
+                      <button
+                        class="btn btn-prev"
+                        data-bs-target="#bootstrapCarousel"
+                        data-bs-slide="prev"
+                      >
+                        Previous
+                      </button>
+                      <button
+                        class="btn btn-next"
+                        data-bs-target="#bootstrapCarousel"
+                        data-bs-slide="next"
+                      >
+                        Next
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Q3 -->
+                  <div class="carousel-item p-4">
+                    <h6>
+                      3. Which component would you use to create a simple,
+                      informative box with a header, body, and potential footer?
+                    </h6>
+                    <div class="form-check">
+                      <input
+                        type="radio"
+                        name="bootstrapQ3"
+                        id="bootstrapQ3a"
+                      />
+                      <label for="bootstrapQ3a">Carousel</label>
+                    </div>
+                    <div class="form-check">
+                      <input
+                        type="radio"
+                        name="bootstrapQ3"
+                        id="bootstrapQ3b"
+                      />
+                      <label for="bootstrapQ3b">Modal</label>
+                    </div>
+                    <div class="form-check">
+                      <input
+                        type="radio"
+                        name="bootstrapQ3"
+                        id="bootstrapQ3c"
+                      />
+                      <label for="bootstrapQ3c">Card</label>
+                    </div>
+                    <div class="form-check">
+                      <input
+                        type="radio"
+                        name="bootstrapQ3"
+                        id="bootstrapQ3d"
+                      />
+                      <label for="bootstrapQ3d">Navbar</label>
+                    </div>
+                    <div class="mt-3">
+                      <button
+                        class="btn btn-prev"
+                        data-bs-target="#bootstrapCarousel"
+                        data-bs-slide="prev"
+                      >
+                        Previous
+                      </button>
+                      <button
+                        class="btn btn-next"
+                        data-bs-target="#bootstrapCarousel"
+                        data-bs-slide="next"
+                      >
+                        Next
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Q4 -->
+                  <div class="carousel-item p-4">
+                    <h6>
+                      4. Which breakpoint prefix is used for devices that are
+                      considered large (e.g., standard desktop screens)?
+                    </h6>
+                    <div class="form-check">
+                      <input
+                        type="radio"
+                        name="bootstrapQ4"
+                        id="bootstrapQ4a"
+                      />
+                      <label for="bootstrapQ4a">col-sm-</label>
+                    </div>
+                    <div class="form-check">
+                      <input
+                        type="radio"
+                        name="bootstrapQ4"
+                        id="bootstrapQ4b"
+                      />
+                      <label for="bootstrapQ4b">col-md-</label>
+                    </div>
+                    <div class="form-check">
+                      <input
+                        type="radio"
+                        name="bootstrapQ4"
+                        id="bootstrapQ4c"
+                      />
+                      <label for="bootstrapQ4c">col-lg-</label>
+                    </div>
+                    <div class="form-check">
+                      <input
+                        type="radio"
+                        name="bootstrapQ4"
+                        id="bootstrapQ4d"
+                      />
+                      <label for="bootstrapQ4d">col-xl-</label>
+                    </div>
+                    <div class="mt-3">
+                      <button
+                        class="btn btn-prev"
+                        data-bs-target="#bootstrapCarousel"
+                        data-bs-slide="prev"
+                      >
+                        Previous
+                      </button>
+                      <button
+                        class="btn btn-next"
+                        data-bs-target="#bootstrapCarousel"
+                        data-bs-slide="next"
+                      >
+                        Next
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Q5 -->
+                  <div class="carousel-item p-4">
+                    <h6>
+                      5. Which class is used to style a button with the
+                      framework's default light-gray background and border?
+                    </h6>
+                    <div class="form-check">
+                      <input
+                        type="radio"
+                        name="bootstrapQ5"
+                        id="bootstrapQ5a"
+                      />
+                      <label for="bootstrapQ5a">btn-light</label>
+                    </div>
+                    <div class="form-check">
+                      <input
+                        type="radio"
+                        name="bootstrapQ5"
+                        id="bootstrapQ5b"
+                      />
+                      <label for="bootstrapQ5b">btn-main</label>
+                    </div>
+                    <div class="form-check">
+                      <input
+                        type="radio"
+                        name="bootstrapQ5"
+                        id="bootstrapQ5c"
+                      />
+                      <label for="bootstrapQ5c">btn-secondary</label>
+                    </div>
+                    <div class="form-check">
+                      <input
+                        type="radio"
+                        name="bootstrapQ5"
+                        id="bootstrapQ5d"
+                      />
+                      <label for="bootstrapQ5d">btn-default</label>
+                    </div>
+                    <div class="mt-3">
+                      <button
+                        class="btn btn-prev"
+                        data-bs-target="#bootstrapCarousel"
+                        data-bs-slide="prev"
+                      >
+                        Previous
+                      </button>
+                      <button
+                        class="btn btn-finish"
+                        data-bs-target="#bootstrapCarousel"
+                        data-bs-slide="next"
+                        id="finishButton"
+                      >
+                        Finish
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Bootstrap Finish -->
+                  <div class="carousel-item text-center p-4">
+                    <div
+                      class="intro-content d-flex flex-column justify-content-center align-items-center h-100"
+                    >
+                      <h3 class="intro-title">Quiz Complete!</h3>
+                      <p class="intro-desc">
+                        Your Score: <span id="bootstrapScore">0 / 5</span>
+                      </p>
+                      <p class="intro-desc">
+                        Great job! You finished the Bootstrap quiz!
+                      </p>
+                      <button
+                        class="btn bootstrap-card btn-lg"
+                        data-bs-slide-to="0"
+                        data-bs-target="#bootstrapCarousel"
+                        id="retestButton"
+                      >
+                        Restart
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
